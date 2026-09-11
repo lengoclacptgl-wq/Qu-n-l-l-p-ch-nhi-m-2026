@@ -1,0 +1,8 @@
+{
+  "name": "Sổ Chủ Nhiệm 11A13 - THPT Trần Quốc Tuấn",
+  "description": "Hệ thống quản lý lớp học, điểm danh, thi đua nề nếp và công tác chủ nhiệm lớp 11A13 Trường THPT Trần Quốc Tuấn",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

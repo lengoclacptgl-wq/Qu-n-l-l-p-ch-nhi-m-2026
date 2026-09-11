@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Seamless Left-to-Right Continuous Marquee */
+@keyframes marquee-ltr-seamless {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-ltr {
+  display: flex !important;
+  width: max-content !important;
+  animation: marquee-ltr-seamless 35s linear infinite !important;
+  will-change: transform;
+}
+
+.animate-marquee-ltr:hover {
+  animation-play-state: paused !important;
+}
